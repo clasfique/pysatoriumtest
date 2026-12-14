@@ -1,0 +1,98 @@
+﻿# Table of contents
+
+* [                                    Navigation](README.md)
+
+## POETRY IN ENGLISH
+
+* [Boots](poetry-in-english/boots.md)
+* [Oscillation](poetry-in-english/oscillation.md)
+* [Cynicism](poetry-in-english/cynicism.md)
+* [Ram](poetry-in-english/ram.md)
+* [Carpetbag](poetry-in-english/carpetbag.md)
+* [Chauvinism](poetry-in-english/chauvinism.md)
+* [Halfwaken](poetry-in-english/halfwaken.md)
+* [Persecution](poetry-in-english/persecution.md)
+* [Prometheus](poetry-in-english/prometheus.md)
+* [Chronology](poetry-in-english/chronology.md)
+* [Manipulative shanenigans](poetry-in-english/manipulative-shanenigans.md)
+* [Prevail](poetry-in-english/prevail.md)
+* [Darkness](poetry-in-english/darkness.md)
+* [Cafe](poetry-in-english/cafe.md)
+* [Philosophy](poetry-in-english/philosophy.md)
+* [Dear one](poetry-in-english/dear-one.md)
+* [Tides](poetry-in-english/tides.md)
+* [Entrancing](poetry-in-english/entrancing.md)
+* [Fata Morgana](poetry-in-english/fata-morgana.md)
+* [The Night](poetry-in-english/the-night.md)
+* [Mosaic](poetry-in-english/mosaic.md)
+* [Time Machine](poetry-in-english/time-machine.md)
+* [Camel](poetry-in-english/camel.md)
+* [Practicing](poetry-in-english/practicing.md)
+* [Questions](poetry-in-english/questions.md)
+* [Moses](poetry-in-english/moses.md)
+* [Borderline](poetry-in-english/borderline.md)
+* [Everlasting](poetry-in-english/everlasting.md)
+* [Masters](poetry-in-english/masters.md)
+* [Positive scepticism](poetry-in-english/positive-scepticism.md)
+
+## ПОЕЗІЯ ПО УКРАЇНСЬКИ <a href="#poetyka-na-ukrainskiy" id="poetyka-na-ukrainskiy"></a>
+
+* [Балада тих, хто далеко](poetyka-na-ukrainskiy/balada-tikh-khto-daleko.md)
+* [Пергамент, який тліє](poetyka-na-ukrainskiy/pergament-yakii-tliye.md)
+* [Снігова балада](poetyka-na-ukrainskiy/snigova-balada.md)
+* [Фронтьєри](poetyka-na-ukrainskiy/frontyeri.md)
+* [Голоси](poetyka-na-ukrainskiy/golosi.md)
+* [Загублена душа](poetyka-na-ukrainskiy/zagublena-dusha.md)
+* [Секвоя](poetyka-na-ukrainskiy/sekvoya.md)
+* [Патаґонія](poetyka-na-ukrainskiy/patagoniya.md)
+* [Зимні води](poetyka-na-ukrainskiy/zimni-vodi.md)
+* [Боснійський психопат](poetyka-na-ukrainskiy/bosniiskii-psikhopat.md)
+* [Напрям лишається незмінним](poetyka-na-ukrainskiy/napryam-lishayetsya-nezminnim.md)
+* [Вона?](poetyka-na-ukrainskiy/vona.md)
+* [Церква](poetyka-na-ukrainskiy/cerkva.md)
+* [Теплі історії](poetyka-na-ukrainskiy/tepli-istoriyi.md)
+* [Ода вітряная](poetyka-na-ukrainskiy/oda-vitryanaya.md)
+* [Скульптор](poetyka-na-ukrainskiy/skulptor.md)
+* [Гельсінки](poetyka-na-ukrainskiy/gelsinki.md)
+* [Ступаючи,не загубись](poetyka-na-ukrainskiy/stupayuchi-ne-zagubis.md)
+* [Ноктюрн](poetyka-na-ukrainskiy/noktyurn.md)
+* [Тривіальність](poetyka-na-ukrainskiy/trivialnist.md)
+* [Еквілібріум](poetyka-na-ukrainskiy/ekvilibrium.md)
+* [Багряний етюд](poetyka-na-ukrainskiy/bagryanii-etyud.md)
+* [Несучи рюкзак сам](poetyka-na-ukrainskiy/nesuchi-ryukzak-sam.md)
+* [Казка](poetyka-na-ukrainskiy/kazka.md)
+* [Гротеск](poetyka-na-ukrainskiy/grotesk.md)
+* [Минувші дні](poetyka-na-ukrainskiy/minuvshi-dni.md)
+* [Сніжинки](poetyka-na-ukrainskiy/snizhinki.md)
+* [0:56](poetyka-na-ukrainskiy/0-56.md)
+* [Закриваючи очі](poetyka-na-ukrainskiy/zakrivayuchi-ochi.md)
+* [Головою об скло](poetyka-na-ukrainskiy/golovoyu-ob-sklo.md)
+* [За горизонтом](poetyka-na-ukrainskiy/za-gorizontom.md)
+* [Споглядаючи](poetyka-na-ukrainskiy/spoglyadayuchi.md)
+* [Під палючим сонцем](poetyka-na-ukrainskiy/pid-palyuchim-soncem.md)
+* [Серед люмінісцентних ламп](poetyka-na-ukrainskiy/sered-lyuminiscentnikh-lamp.md)
+* [Сонце](poetyka-na-ukrainskiy/sonce.md)
+* [Країна Дежавю](poetyka-na-ukrainskiy/krayina-dezhavyu.md)
+* [Сон](poetyka-na-ukrainskiy/son.md)
+* [Короткий удар](poetyka-na-ukrainskiy/korotkii-udar.md)
+* [Дикий танець](poetyka-na-ukrainskiy/dikii-tanec.md)
+
+## POEZIJA PO HRVATSKU
+
+* [Kad se cemo naci](poezija-po-hrvatsku/kad-se-cemo-naci.md)
+
+## POEZJA PO POLSKU
+
+* [Katowicka cyganeria](poezja-po-polsku/katowicka-cyganeria.md)
+
+## Archive(2022-2024)
+
+* [Ataxia](archive-2022-2024/ataxia.md)
+* [Мейнфрейм](archive-2022-2024/meinfreim.md)
+* [Farlands](archive-2022-2024/farlands.md)
+* [(without a name)](archive-2022-2024/without-a-name.md)
+* [Високі сподівання](archive-2022-2024/visoki-spodivannya.md)
+* [Перезавантаження](archive-2022-2024/perezavantazhennya.md)
+* [-](archive-2022-2024/undefined.md)
+
+

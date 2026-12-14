@@ -1,0 +1,118 @@
+{
+    "$schema":  "https://mintlify.com/docs.json",
+    "theme":  "mint",
+    "version":  2,
+    "name":  "pysatorium",
+    "colors":  {
+                   "dark":  "#15803D",
+                   "primary":  "#16A34A",
+                   "light":  "#07C983"
+               },
+    "navigation":  {
+                       "groups":  [
+                                      {
+                                          "pages":  [
+                                                        "poetry-in-english/boots",
+                                                        "poetry-in-english/borderline",
+                                                        "poetry-in-english/cafe",
+                                                        "poetry-in-english/camel",
+                                                        "poetry-in-english/carpetbag",
+                                                        "poetry-in-english/chauvinism",
+                                                        "poetry-in-english/chronology",
+                                                        "poetry-in-english/cynicism",
+                                                        "poetry-in-english/darkness",
+                                                        "poetry-in-english/dear-one",
+                                                        "poetry-in-english/entrancing",
+                                                        "poetry-in-english/everlasting",
+                                                        "poetry-in-english/fata-morgana",
+                                                        "poetry-in-english/halfwaken",
+                                                        "poetry-in-english/manipulative-shanenigans",
+                                                        "poetry-in-english/masters",
+                                                        "poetry-in-english/mosaic",
+                                                        "poetry-in-english/moses",
+                                                        "poetry-in-english/oscillation",
+                                                        "poetry-in-english/persecution",
+                                                        "poetry-in-english/philosophy",
+                                                        "poetry-in-english/positive-scepticism",
+                                                        "poetry-in-english/practicing",
+                                                        "poetry-in-english/prevail",
+                                                        "poetry-in-english/prometheus",
+                                                        "poetry-in-english/questions",
+                                                        "poetry-in-english/ram",
+                                                        "poetry-in-english/the-night",
+                                                        "poetry-in-english/tides",
+                                                        "poetry-in-english/time-machine"
+                                                    ],
+                                          "group":  "Poetry in English"
+                                      },
+                                      {
+                                          "pages":  [
+                                                        "poetyka-na-ukrainskiy/0-56",
+                                                        "poetyka-na-ukrainskiy/bagryanii-etyud",
+                                                        "poetyka-na-ukrainskiy/balada-tikh-khto-daleko",
+                                                        "poetyka-na-ukrainskiy/bosniiskii-psikhopat",
+                                                        "poetyka-na-ukrainskiy/cerkva",
+                                                        "poetyka-na-ukrainskiy/dikii-tanec",
+                                                        "poetyka-na-ukrainskiy/ekvilibrium",
+                                                        "poetyka-na-ukrainskiy/frontyeri",
+                                                        "poetyka-na-ukrainskiy/gelsinki",
+                                                        "poetyka-na-ukrainskiy/golosi",
+                                                        "poetyka-na-ukrainskiy/golovoyu-ob-sklo",
+                                                        "poetyka-na-ukrainskiy/grotesk",
+                                                        "poetyka-na-ukrainskiy/kazka",
+                                                        "poetyka-na-ukrainskiy/korotkii-udar",
+                                                        "poetyka-na-ukrainskiy/krayina-dezhavyu",
+                                                        "poetyka-na-ukrainskiy/minuvshi-dni",
+                                                        "poetyka-na-ukrainskiy/napryam-lishayetsya-nezminnim",
+                                                        "poetyka-na-ukrainskiy/nesuchi-ryukzak-sam",
+                                                        "poetyka-na-ukrainskiy/noktyurn",
+                                                        "poetyka-na-ukrainskiy/oda-vitryanaya",
+                                                        "poetyka-na-ukrainskiy/patagoniya",
+                                                        "poetyka-na-ukrainskiy/pergament-yakii-tliye",
+                                                        "poetyka-na-ukrainskiy/pid-palyuchim-soncem",
+                                                        "poetyka-na-ukrainskiy/sekvoya",
+                                                        "poetyka-na-ukrainskiy/sered-lyuminiscentnikh-lamp",
+                                                        "poetyka-na-ukrainskiy/skulptor",
+                                                        "poetyka-na-ukrainskiy/snigova-balada",
+                                                        "poetyka-na-ukrainskiy/snizhinki",
+                                                        "poetyka-na-ukrainskiy/son",
+                                                        "poetyka-na-ukrainskiy/sonce",
+                                                        "poetyka-na-ukrainskiy/spoglyadayuchi",
+                                                        "poetyka-na-ukrainskiy/stupayuchi-ne-zagubis",
+                                                        "poetyka-na-ukrainskiy/tepli-istoriyi",
+                                                        "poetyka-na-ukrainskiy/trivialnist",
+                                                        "poetyka-na-ukrainskiy/vona",
+                                                        "poetyka-na-ukrainskiy/za-gorizontom",
+                                                        "poetyka-na-ukrainskiy/zagublena-dusha",
+                                                        "poetyka-na-ukrainskiy/zakrivayuchi-ochi",
+                                                        "poetyka-na-ukrainskiy/zimni-vodi"
+                                                    ],
+                                          "group":  "Поезія по-українськи"
+                                      },
+                                      {
+                                          "pages":  [
+                                                        "poezija-po-hrvatsku/kad-se-cemo-naci"
+                                                    ],
+                                          "group":  "Poezija po hrvatsku"
+                                      },
+                                      {
+                                          "pages":  [
+                                                        "poezja-po-polsku/katowicka-cyganeria"
+                                                    ],
+                                          "group":  "Poezja po polsku"
+                                      },
+                                      {
+                                          "pages":  [
+                                                        "archive-2022-2024/ataxia",
+                                                        "archive-2022-2024/farlands",
+                                                        "archive-2022-2024/meinfreim",
+                                                        "archive-2022-2024/perezavantazhennya",
+                                                        "archive-2022-2024/undefined",
+                                                        "archive-2022-2024/visoki-spodivannya",
+                                                        "archive-2022-2024/without-a-name"
+                                                    ],
+                                          "group":  "Archive (2022–2024)"
+                                      }
+                                  ]
+                   }
+}
