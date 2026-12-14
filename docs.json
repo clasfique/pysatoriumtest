@@ -11,7 +11,8 @@
     "navigation":  {
                        "groups":  [
                                       {
-                                          "pages":  [
+                                          "pages": [
+                                            "poetry-in-english/boots-2",
                                                         "poetry-in-english/boots",
                                                         "poetry-in-english/borderline",
                                                         "poetry-in-english/cafe",
