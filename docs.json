@@ -1,6 +1,6 @@
 {
     "$schema":  "https://mintlify.com/docs.json",
-    "theme":  "mint",
+    "theme":  "sequoia",
     "version":  2,
     "name":  "pysatorium",
     "colors":  {
@@ -114,5 +114,21 @@
                                           "group":  "Archive (2022–2024)"
                                       }
                                   ]
-                   }
+                  },
+                  "logo": {
+                    "light": "/images/image.png",
+                    "dark": "/images/image.png"
+                  },
+                  "favicon": {
+                    "light": "/images/image.png",
+                    "dark": "/images/image.png"
+                  },
+                  "fonts": {
+                    "family": "Source Sans Pro"
+                  },
+                  "footer": {
+                    "socials": {
+                      "instagram": "https://instagram.com/najboljihrvatusvemiru_"
+                    }
+                  }
 }
