@@ -1,12 +1,12 @@
 {
     "$schema":  "https://mintlify.com/docs.json",
-    "theme":  "mint",
+    "theme":  "sequoia",
     "version":  2,
     "name":  "pysatorium",
     "colors":  {
-                   "dark":  "#15803D",
-                   "primary":  "#16A34A",
-                   "light":  "#07C983"
+                   "dark":  "#0D31BB",
+                   "primary":  "#2125FF",
+                   "light":  "#448DFF"
                },
     "navigation":  {
                        "groups":  [
