@@ -129,6 +129,9 @@
                   "integrations": {
                     "telemetry": {
                       "enabled": true
+                    },
+                    "ga4": {
+                      "measurementId": "G-Y9NMBRR5Z3"
                     }
                   },
                   "icons": {
