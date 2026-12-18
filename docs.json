@@ -129,6 +129,9 @@
                   "integrations": {
                     "telemetry": {
                       "enabled": true
+                    },
+                    "clarity": {
+                      "projectId": "zv6opnyjwd"
                     }
                   },
                   "icons": {
